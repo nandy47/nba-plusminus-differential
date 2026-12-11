@@ -47,16 +47,25 @@ python3 -m venv .venv
 source .venv/bin/activate            # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
-python scripts/fetch_data.py         # 63 requests to stats.nba.com, takes 1-2 minutes
-python scripts/build.py              # computes the metrics and rewrites index.html
+python refresh.py                    # downloads stats (63 requests, 1-2 min) and rebuilds index.html
 open index.html                      # macOS; on Windows: start index.html; Linux: xdg-open index.html
 ```
 
-For another season, pass `--season` to both scripts, e.g. `--season 2025-26`.
+`refresh.py` options:
+
+| Command | What it does |
+|---|---|
+| `python refresh.py` | Download the latest stats and rebuild `index.html` and the CSVs |
+| `python refresh.py --push` | Same, then commit and push so GitHub Pages updates (skips if nothing changed) |
+| `python refresh.py --skip-fetch` | Rebuild from data already downloaded (e.g. after editing the template) |
+| `python refresh.py --season 2025-26` | Any other season |
+
+The two steps can also be run separately: `python scripts/fetch_data.py` then `python scripts/build.py`.
 
 ### What each file does
 
 ```
+refresh.py                    one command: fetch + build (+ optional git push)
 scripts/fetch_data.py         downloads raw JSON from stats.nba.com into data/raw/<season>/
 scripts/build.py              SRS ratings, schedule adjustment, ridge regression → CSVs + index.html
 templates/index.template.html page layout and interactivity; build.py injects the data
