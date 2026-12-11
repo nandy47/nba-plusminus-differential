@@ -1,0 +1,11 @@
+# raw NBA.com responses (re-download with scripts/fetch_data.py)
+data/raw/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store

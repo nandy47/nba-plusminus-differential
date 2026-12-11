@@ -1,0 +1,31 @@
+team,name,gp,w,l,min,pm,srs_per48
+ATL,Atlanta Hawks,23,14,9,1109.0,60,1.9
+BOS,Boston Celtics,24,16,8,1157.0,206,7.5
+BKN,Brooklyn Nets,23,8,15,1114.0,-128,-6.6
+CHA,Charlotte Hornets,22,5,17,1061.0,-179,-8.7
+CHI,Chicago Bulls,23,9,14,1114.0,-138,-6.8
+CLE,Cleveland Cavaliers,24,10,14,1157.0,-66,-3.8
+DAL,Dallas Mavericks,23,13,10,1104.0,17,2.6
+DEN,Denver Nuggets,22,12,10,1066.0,-33,-0.9
+DET,Detroit Pistons,23,15,8,1114.0,127,5.0
+GSW,Golden State Warriors,23,13,10,1109.0,7,1.1
+HOU,Houston Rockets,24,19,5,1152.0,227,9.7
+IND,Indiana Pacers,24,9,15,1152.0,-33,-2.1
+LAC,LA Clippers,23,5,18,1109.0,-137,-3.9
+LAL,Los Angeles Lakers,24,18,6,1157.0,129,5.0
+MEM,Memphis Grizzlies,25,16,9,1205.0,157,5.8
+MIA,Miami Heat,23,15,8,1109.0,52,1.7
+MIL,Milwaukee Bucks,25,5,20,1200.0,-239,-8.1
+MIN,Minnesota Timberwolves,25,18,7,1205.0,220,8.3
+NOP,New Orleans Pelicans,25,7,18,1225.0,-158,-6.3
+NYK,New York Knicks,24,13,11,1157.0,80,1.4
+OKC,Oklahoma City Thunder,24,12,12,1152.0,57,2.2
+ORL,Orlando Magic,22,11,11,1061.0,-36,-2.0
+PHI,Philadelphia 76ers,25,18,7,1200.0,22,0.3
+PHX,Phoenix Suns,23,10,13,1109.0,-57,-2.0
+POR,Portland Trail Blazers,24,15,9,1152.0,92,5.4
+SAC,Sacramento Kings,23,3,20,1104.0,-283,-9.4
+SAS,San Antonio Spurs,25,20,5,1205.0,267,10.7
+TOR,Toronto Raptors,23,10,13,1109.0,36,0.9
+UTA,Utah Jazz,25,7,18,1210.0,-126,-2.3
+WAS,Washington Wizards,24,9,15,1162.0,-143,-6.5
